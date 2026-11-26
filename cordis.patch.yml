@@ -1,0 +1,4 @@
+# Mount the app-restart plugin into this profile's Host tree.
+- insert:
+    - id: app-restart
+      name: '@local/dsh-app-restart'

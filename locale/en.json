@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "App Restart",
+    "description": "Adds a restart button to the Windows title bar of the DSH desktop app, immediately left of the minimize / maximize / close buttons. Clicking it restarts the whole app."
+  }
+}
